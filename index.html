@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC y Sobrepeso: Información y Herramientas | Proyecto Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Centro de Información: Obesidad, Sobrepeso e IMC</h1>
+        <nav>
+            <a href="index.html">Inicio (Información)</a>
+            <a href="calculadora.html">Calculadora IMC</a>
+            <a href="operaciones/consulta.php">Ver Registros</a>
+            <a href="informacion_detallada.html">Detalles Científicos</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        
+        <section class="info-section">
+            <h2>¿Qué son el Sobrepeso y la Obesidad?</h2>
+            <p>
+                El sobrepeso y la obesidad se definen como una **acumulación anormal o excesiva de grasa** que puede ser perjudicial para la salud. Es un problema de salud pública mundial en constante aumento.
+            </p>
+            <p>
+                Estas condiciones son el resultado de un desequilibrio energético entre las calorías consumidas y las calorías gastadas. La dieta y la actividad física son factores clave.
+            </p>
+        </section>
+
+        <hr>
+
+        <section class="info-section">
+            <h2>El Índice de Masa Corporal (IMC)</h2>
+            <p>
+                El IMC es la herramienta de cribado más utilizada y sencilla para evaluar el estado nutricional de una persona. Se calcula dividiendo el peso de una persona en kilogramos por el cuadrado de su altura en metros ($IMC = \frac{peso (kg)}{altura^2 (m^2)}$).
+            </p>
+            <h3>Clasificación del IMC (Adultos)</h3>
+            <table class="imc-table">
+                <thead>
+                    <tr>
+                        <th>Clasificación</th>
+                        <th>IMC (kg/m²)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Bajo peso</td><td>< 18.5</td></tr>
+                    <tr><td>Normal</td><td>18.5 – 24.9</td></tr>
+                    <tr><td>Sobrepeso</td><td>25.0 – 29.9</td></tr>
+                    <tr><td>Obesidad (Clase I, II, III)</td><td>≥ 30.0</td></tr>
+                </tbody>
+            </table>
+                        <p class="source-note">
+                *Esta clasificación es una guía general y no debe sustituir la opinión de un profesional de la salud.
+            </p>
+        </section>
+
+        <hr>
+
+        <section class="nav-links">
+            <h2>Herramientas y Más Información</h2>
+            <p>Utiliza los siguientes enlaces para interactuar con nuestro proyecto:</p>
+            <ul>
+                <li>
+                    <strong><a href="calculadora.html">Calculadora de IMC:</a></strong> 
+                    Ingresa tus datos de peso y altura para obtener tu IMC y registrarlo en nuestra base de datos.
+                </li>
+                <li>
+                    <strong><a href="operaciones/consulta.php">Revisar Registros:</a></strong> 
+                    Consulta la lista de IMCs registrados, incluyendo detalles para actualizar o eliminar datos.
+                </li>
+                <li>
+                    <strong><a href="informacion_detallada.html">Información Detallada:</a></strong> 
+                    Explora los riesgos de salud asociados, estrategias de prevención y pautas nutricionales.
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto desarrollado para SMII Implementa Aplicaciones Web | Docente: M.E. LUIS ENRIQUE AVENDAÑO ALANIS</p>
+    </footer>
+</body>
+</html>

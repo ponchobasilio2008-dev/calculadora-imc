@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC - Ingreso de Datos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Calculadora de IMC y Registro</h1>
+        <nav>
+            <a href="index.html">Inicio (Información)</a>
+            <a href="calculadora.html">Calculadora IMC</a>
+            <a href="operaciones/consulta.php">Ver Registros</a>
+            <a href="informacion_detallada.html">Detalles Científicos</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        
+        <section class="registro-imc">
+            <h2>Ingresa tus Datos para el Cálculo y Registro</h2>
+            
+            <form action="operaciones/registro.php" method="POST">
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required 
+                           placeholder="Tu nombre para el registro" maxlength="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="peso">Peso (kg):</label>
+                    <input type="number" id="peso" name="peso" step="0.01" min="1" required 
+                           placeholder="Ej: 75.5">
+                </div>
+
+                <div class="form-group">
+                    <label for="altura">Altura (metros):</label>
+                    <input type="number" id="altura" name="altura" step="0.01" min="0.5" max="3" required 
+                           placeholder="Ej: 1.70">
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Calcular y Registrar en BD
+                </button>
+            </form>
+            <p class="source-note">Todos los campos son obligatorios para el registro.</p>
+        </section>
+
+        <p class="back-link"><a href="index.html">← Volver a la página principal informativa</a></p>
+
+    </main>
+
+    <footer>
+        <p>Proyecto desarrollado para SMII Implementa Aplicaciones Web</p>
+    </footer>
+</body>
+</html>
